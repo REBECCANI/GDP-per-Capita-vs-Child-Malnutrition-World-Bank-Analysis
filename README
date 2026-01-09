@@ -1,0 +1,149 @@
+🌍 GDP per Capita and Child Malnutrition
+
+World Bank Data Analysis
+
+📌 Project Overview
+
+This project explores the relationship between GDP per capita and malnutrition prevalence among children under five, using data from the World Bank Indicators.
+
+The goal is to understand how economic development relates to child nutrition outcomes across countries, years, and geographical regions, and to practice working with real-world, multi-year development data.
+
+This analysis was completed as part of a data analysis assignment and later refined for portfolio presentation.
+
+📊 Data Sources
+
+All data used in this project comes from the World Bank Open Data platform:
+
+GDP per capita (current US$)
+
+Malnutrition prevalence, weight for age (% of children under 5)
+
+Country metadata (geographical regions)
+
+The dataset spans multiple decades and includes most countries globally, allowing for cross-country and longitudinal analysis.
+
+🧠 Key Question
+
+How does GDP per capita relate to child malnutrition, and do these patterns differ across geographical regions?
+
+🔧 Methodology (What Was Done)
+
+Data Cleaning
+
+Replaced World Bank missing value markers ("..") with NaN
+
+Converted all year-based values to numeric types
+
+Data Reshaping
+
+Transformed the data from wide format (one column per year) to long format
+
+Each row represents one country in one year
+
+This ensures that:
+
+one dot in the scatter plot = one country-year observation
+
+Data Integration
+
+Merged GDP, malnutrition, and region data using country codes
+
+Removed rows with missing GDP or malnutrition values
+
+Visualization
+
+Created scatter plots of:
+
+Malnutrition prevalence vs GDP per capita
+
+Colored by geographical region (excluding North America)
+
+Applied transparency to better visualize dense regions
+
+📈 Visualizations
+
+The main visualization is a scatter plot where:
+
+X-axis: GDP per capita (current US$)
+
+Y-axis: Malnutrition prevalence (% of children under 5)
+
+Color: Geographical region
+
+Each point represents a single country in a single year.
+
+📝 Observations & Insights
+1️⃣ Overall Relationship
+
+There is a clear negative relationship between GDP per capita and child malnutrition.
+
+Countries with higher income levels generally experience lower malnutrition prevalence, especially when moving from very low to moderate income levels.
+
+2️⃣ Diminishing Returns of Income
+
+The relationship is non-linear:
+
+At low GDP levels, small increases in income are associated with large reductions in malnutrition.
+
+At higher GDP levels, malnutrition is already low, and additional income leads to much smaller improvements.
+
+This suggests diminishing returns of income on malnutrition reduction.
+
+3️⃣ Regional Patterns
+
+Distinct regional clusters are visible:
+
+Sub-Saharan Africa and South Asia tend to have lower GDP per capita and higher malnutrition rates.
+
+Europe & Central Asia and East Asia & Pacific cluster at higher income levels with consistently low malnutrition.
+
+Latin America & Caribbean shows moderate income levels with relatively lower malnutrition compared to regions at similar GDP levels.
+
+These patterns indicate that geographical and structural factors, beyond income alone, influence nutritional outcomes.
+
+4️⃣ Variability Among Low-Income Countries
+
+At low GDP levels, malnutrition rates vary widely:
+
+Some countries perform significantly better than others despite similar income levels.
+
+This suggests the importance of policy choices, health systems, food access, and social programs.
+
+⚠️ Important Notes
+
+This analysis identifies associations, not causation.
+
+GDP per capita is a broad economic indicator and does not capture income distribution or inequality.
+
+Malnutrition outcomes depend on many factors beyond income, including governance, healthcare, and education.
+
+🛠 Tools & Libraries
+
+Python
+
+Pandas (data cleaning and reshaping)
+
+NumPy
+
+Matplotlib (visualization)
+
+📁 Repository Structure
+├── GDP&MALN.ipynb
+├── GDP.xls
+├── maln.xls
+├── README.md
+
+
+🚀 What This Project Demonstrates
+
+Working with real-world, multi-year development data
+
+Data cleaning and reshaping for correct statistical visualization
+
+Thoughtful interpretation of socioeconomic indicators
+
+Clear communication of insights using visual analysis
+
+✨ Author
+
+Rebecca Nishimwe
